@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:pkardevops50@gmail.com"><img src="https://img.shields.io/badge/Email-pkardevops50%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:lingarajkar86@gmail.com"><img src="https://img.shields.io/badge/Email-lingarajkar86%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <!-- Add your LinkedIn URL below and uncomment -->
   <!-- <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
   <img src="https://img.shields.io/badge/Location-India-138808?style=for-the-badge" alt="India" />
@@ -178,7 +178,7 @@ I'm a **security-minded DevOps / SRE engineer** with **9.5+ years** of experienc
 
 ## 🤝 Let's Connect
 
-I enjoy conversations about **platform engineering, Kubernetes, GitOps, DevSecOps, and putting LLMs into production safely**. Open to collaboration and new opportunities; the fastest way to reach me is by [email](mailto:pkardevops50@gmail.com).
+I enjoy conversations about **platform engineering, Kubernetes, GitOps, DevSecOps, and putting LLMs into production safely**. Open to collaboration and new opportunities; the fastest way to reach me is by [email](mailto:lingarajkar86@gmail.com).
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" />
