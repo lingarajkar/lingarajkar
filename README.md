@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D5635AQG4678yG_pFYw/profile-framedphoto-shrink_800_800/B56Z1PjITnJgAg-/0/1775156102635?e=1791108000&v=beta&t=-L9HMlTnHSlEWdKW5AZS3sWpzlg1WOQYVKSaSNfdLV8" alt="Lingaraj Kar" />
+  <img src="https://www.linkedin.com/in/lingarajkar/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BVf9rHlVfRheLa%2BRc4bFwsg%3D%3D" alt="Lingaraj Kar" />
 </p>
 
 <p align="center">
