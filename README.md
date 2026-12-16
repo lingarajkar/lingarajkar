@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://www.linkedin.com/in/lingarajkar/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BVf9rHlVfRheLa%2BRc4bFwsg%3D%3D" alt="Lingaraj Kar" />
+  <img src="./my pic lingaraj kar.jpg" alt="Lingaraj Kar" width="180" />
 </p>
 
 <p align="center">
